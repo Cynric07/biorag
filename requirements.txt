@@ -1,0 +1,6 @@
+anthropic>=0.25.0
+chromadb>=0.4.22
+sentence-transformers>=2.7.0
+PyMuPDF>=1.24.0
+rich>=13.7.0
+click>=8.1.7

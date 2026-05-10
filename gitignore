@@ -1,0 +1,32 @@
+# API keys — never commit these
+.env
+
+# ChromaDB vector store — large binary files, regenerate with `ingest`
+chroma_db/
+
+# Your local paper PDFs (optional — add if you want a cleaner repo)
+# data/papers/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
